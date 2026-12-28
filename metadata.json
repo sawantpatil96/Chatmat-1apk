@@ -1,0 +1,10 @@
+{
+  "name": "Instagram",
+  "description": "A fully featured, highly interactive social photo-sharing experience inspired by Instagram, complete with a home feed, stories viewer, responsive create tool with photo filters, explore search, reels simulator, direct messaging, and customizable profiles.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

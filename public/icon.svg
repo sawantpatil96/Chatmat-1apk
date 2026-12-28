@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="chatmatGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9333ea" />
+      <stop offset="52%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#chatmatGrad)" />
+  <path
+    d="M256 112c-84 0-152 60.8-152 136 0 38.4 17.8 73.1 46.5 97.9l-14.2 52.3c-1.8 6.6 4.7 12.3 11 9.6l57.6-25.2c16.1 4.8 33.3 7.4 51.1 7.4 84 0 152-60.8 152-136S340 112 256 112z"
+    fill="#ffffff"
+  />
+  <circle cx="204" cy="248" r="18" fill="#9333ea" />
+  <circle cx="256" cy="248" r="18" fill="#ec4899" />
+  <circle cx="308" cy="248" r="18" fill="#f97316" />
+</svg>
